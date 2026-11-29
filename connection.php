@@ -14,7 +14,7 @@ function connectPdo()
 function createTodoData($todoText)
 {
     $dbh = connectPdo();
-    $sql = "INSERT INTO todos (content) VALUES '{$todoText}'" ; 
+    $sql = 'INSERT INTO todos (content) VALUES ("' . $todoText . '")';
     $dbh->query($sql);
 }
 
