@@ -34,12 +34,12 @@ setToken();
           <td><?= e($todo['id']); ?></td>
           <td><?= e($todo['content']); ?></td>
           <td>
-            <!--<a href="edit.php?id=<?= $todo['id']; ?>">更新</a>-->
+            <!--<a href="edit.php?id=<?//= $todo['id']; ?>">更新</a>-->
             <a href="edit.php?id=<?= e($todo['id']); ?>">更新</a>
           </td>
           <td>
             <form action="store.php" method="post">
-              <!--<input type="hidden" name="id" value="<?= $todo['id']; ?>">-->
+              <!--<input type="hidden" name="id" value="<?//= $todo['id']; ?>">-->
               <input type="hidden" name="id" value="<?= e($todo['id']); ?>">
               <input type="hidden" name="token" value="<?= $_SESSION['token']; ?>">  <!-- 追記 -->
               <button type="submit">削除</button>
